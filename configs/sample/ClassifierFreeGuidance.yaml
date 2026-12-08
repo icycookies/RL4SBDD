@@ -1,0 +1,11 @@
+bad_model: ref
+guide_weight: 1.2
+explore_end_step: 40
+solver: ode_brute_force
+noise_scale: 0.2
+classifier_input_scale: 
+- 1
+- 1
+- 1
+bad_model_config: ./configs/molcraft.yaml
+bad_model_ckpt: ./checkpoints/molcraft.ckpt

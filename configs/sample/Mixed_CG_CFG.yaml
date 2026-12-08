@@ -1,0 +1,18 @@
+bad_model: ref
+cfg_guide_weight: 1.2
+bad_model_config: ./configs/molcraft.yaml
+bad_model_ckpt: ./checkpoints/molcraft.ckpt
+cg_guide_weight: 30
+value_model_config: ./configs/train/critique_sbdd.yaml
+value_model_ckpt: ./checkpoints/value.ckpt
+coef:
+  - 0.5
+  - 0.0
+  - 0.5
+classifier_input_scale:
+  - 1
+  - 1
+  - 1
+cg_start_step: 40
+cfg_end_step: 40
+noise_scale: 0.2
