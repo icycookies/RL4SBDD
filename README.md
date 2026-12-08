@@ -8,7 +8,7 @@ The code is developed based on the open-sourced project [OpenBioMed](https://git
 The processed CrossDocked2020 dataset can be downloaded [here](https://figshare.com/articles/dataset/crossdocked_pocket10_with_protein_tar_gz/25878871). Unzip the file and place the `crossdocked_pocket10_with_protein` in the `data` folder. Download the `split_by_name.pt` [here](https://drive.google.com/drive/folders/1CzwxmTpjbrt83z_wBzcQncq84OVDPurM) and 'test_set.zip' [here](https://drive.google.com/drive/folders/1j21cc7-97TedKh_El5E34yI8o5ckI7eK) and place them in the `data` folder.
 
 ### Sampling and Evaluation
-Place `molcraft.ckpt` (reference), `policy.ckpt`, and `value.ckpt` in the local `checkpoints/` directory. In the mixed sampler configuration, `cfg_guide_weight` is the coefficient 1 + w in the paper, so 1.2 corresponds to w = 0.2. To run the sampling and evaluation, you can use the following commands:
+Place `molcraft.ckpt` (reference), `policy.ckpt`, and `value.ckpt` in the local `checkpoints/` directory. The checkpoint can be downloaded [here](https://cloud.tsinghua.edu.cn/d/03fcc2754dd44db9be84/). In the mixed sampler configuration, `cfg_guide_weight` is the coefficient 1 + w in the paper, so 1.2 corresponds to w = 0.2. To run the sampling and evaluation, you can use the following commands:
 
 ```bash
 bash scripts/sample/rl4sbdd-m.sh # Sampling with 10 molecules per pocket
